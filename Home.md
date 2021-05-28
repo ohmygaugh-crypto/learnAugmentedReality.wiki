@@ -44,3 +44,7 @@ https://3sidedcube.com/ar-js-a-guide-to-developing-an-augmented-reality-web-app/
 https://medium.com/arjs/ar-code-a-fast-path-to-augmented-reality-60e51be3cbdf
 https://x-team.com/blog/3d-webgl-threejs/
 https://devsnap.me/three-js-games
+
+**Real Life Applications**
+https://twitter.com/i/status/1398289843201904651
+
